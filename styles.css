@@ -1,0 +1,237 @@
+/* ====================================
+   DESIGN TOKENS (GLOBAL SPACING SYSTEM)
+   Adjust ONLY these values to control layout
+   ==================================== */
+
+:root {
+    /* Base spacing unit (change this to scale everything) */
+    --space-sm: 0.75rem;
+    --space-md: 1.5rem;
+    --space-lg: 3rem;
+}
+
+/* ====================================
+   GLOBAL STYLES
+   ==================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #111111;
+    line-height: 1.8;
+    display: block;
+}
+
+/* Reusable container class */
+.container {
+    width: 90%;  /* limits the container to 90% of the viewing area (viewport) */
+    max-width: 750px;  /* limits the container width on larger screens */
+    margin: 0 auto;   /* centers the container */
+}
+
+/* ====================================
+   HEADER
+   ==================================== */
+
+header {
+    background-color: #111111;
+    color: white;
+    text-align: center;
+    padding: var(--space-md);
+}
+
+header h1 {
+    margin-bottom: var(--space-sm);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: var(--space-md);
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ====================================
+   MAIN SECTIONS
+   ==================================== */
+
+section {
+    max-width: 1000px;
+    margin: 0 auto;
+
+    /* ONLY vertical spacing control for sections */
+    padding: var(--space-sm) var(--space-sm);
+}
+
+/* Remove section + section margin rule entirely */
+
+/* Section titles */
+section h2 {
+    margin-bottom: var(--space-md);
+    text-align: center;
+    font-size: 36px;
+}
+
+/* Paragraph spacing */
+section p {
+    margin-bottom: var(--space-sm);
+}
+
+/* ====================================
+   PROJECTS SECTION
+   ==================================== */
+
+.projects-wrapper {
+
+    /* Centers slideshow */
+    display: flex;
+    justify-content: center;
+
+    /* Space below slideshow */
+    margin-bottom: 2rem;
+}
+
+/* ====================================
+   ABOUT SECTION
+   ==================================== */
+
+#about {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #a0a0a0;
+}
+
+   #about img {
+    width: 180px;
+    height: 180px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    display: block;
+
+    /* consistent spacing using system */
+    margin: var(--space-md) auto;
+}
+
+/* ====================================
+   SKILLS SECTION
+   ==================================== */
+
+.skill {
+    margin-bottom: var(--space-md);
+}
+
+#skills {
+    max-width:700px;
+}
+
+progress {
+    width: 100%;
+    height: 24px;
+    margin-top: var(--space-sm);
+}
+
+/* ====================================
+   FOOTER
+   ==================================== */
+
+footer {
+    background-color: #111111;
+    color: white;
+    text-align: center;
+    padding: var(--space-lg);
+}
+
+.social-links {
+    margin-top: var(--space-md);
+    display: flex;
+    justify-content: center;
+    gap: var(--space-md);
+}
+
+.social-links a {
+    color: white;
+    font-size: 1.5rem;
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    opacity: 0.7;
+}
+
+/* ====================================
+   TABLET
+   ==================================== */
+
+@media (max-width: 768px) {
+
+    section {
+        padding: var(--space-md);
+    }
+
+    nav ul {
+        gap: var(--space-sm);
+    }
+
+    #about img {
+        width: 150px;
+        height: 150px;
+    }
+}
+
+/* ====================================
+   MOBILE
+   ==================================== */
+
+@media (max-width: 480px) {
+
+    header {
+        padding: var(--space-md);
+    }
+
+    section {
+        padding: var(--space-md);
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #about img {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+/* ===============================
+   HARD RESET: FIX BROKEN LAYOUT
+   =============================== */
+
+/* Ensure sections stack vertically */
+section {
+    display: block;
+}
+
+/* Prevent any accidental flex layout inheritance */
+header, footer {
+    display: block;
+}

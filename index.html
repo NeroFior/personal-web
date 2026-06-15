@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Page encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive scaling -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Homepage</title>
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Slideshow stylesheet (must NOT override global layout rules) -->
+    <link rel="stylesheet" href="slideshow.css">
+
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- =========================
+     HEADER
+========================== -->
+<header>
+    <h1>NeroFior</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- =========================
+     PROJECTS SECTION
+     FIX: slideshow is fully contained
+========================== -->
+<section id="projects">
+    <div class="container">
+        <h2>Projects</h2>
+
+        <!-- IMPORTANT:
+            This wrapper prevents layout collapse -->
+        <div class="projects-wrapper">
+
+            <!-- Slider container MUST define layout context -->
+            <div class="slider-container">
+
+                <div class="slide fade active">
+                    <img src="images/barkerbox_subscription_form.jpg" alt="Project 1">
+                    <div class="overlay">
+                        <h3>BarkerBox Subscription Form</h3>
+                        <p>Subscription sign-up form project.</p>
+                    </div>
+                </div>
+
+                <div class="slide fade">
+                    <img src="images/cakeraffle_generator.jpg" alt="Project 2">
+                    <div class="overlay">
+                        <h3>Cake Raffle Generator</h3>
+                        <p>Office raffle tool built with JavaScript.</p>
+                    </div>
+                </div>
+
+                <div class="slide fade">
+                    <img src="images/facebomp_game.jpg" alt="Project 3">
+                    <div class="overlay">
+                        <h3>FaceBomp Game</h3>
+                        <p>Browser-based game with sound effects.</p>
+                    </div>
+                </div>
+
+                <div class="slide fade">
+                    <img src="images/gifgala_invite.jpg" alt="Project 4">
+                    <div class="overlay">
+                        <h3>GIF Gala Invite</h3>
+                        <p>Interactive event invitation generator.</p>
+                    </div>
+                </div>
+
+                <div class="slide fade">
+                    <img src="images/hoverchair_webpage.jpg" alt="Project 5">
+                    <div class="overlay">
+                        <h3>Hover Chairs</h3>
+                        <p>Product showcase landing page.</p>
+                    </div>
+                </div>
+
+                <!-- Navigation dots -->
+                <div class="dots">
+                    <span class="dot active-dot" onclick="currentSlide(0)"></span>
+                    <span class="dot" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                    <span class="dot" onclick="currentSlide(3)"></span>
+                    <span class="dot" onclick="currentSlide(4)"></span>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- NOTE:
+         Removed this paragraph because it interferes with layout flow -->
+</section>
+
+<!-- =========================
+     ABOUT
+========================== -->
+<section id="about">
+    <div class="container">
+        <h2>About Me</h2>
+
+        <img src="images/profile.jpg" alt="Photo of NeroFior">
+
+        <p>
+            Hi, I'm NeroFior. Welcome to my personal homepage.
+            I build web projects and explore interactive design.
+        </p>
+
+        <p>
+            <a href="resume.pdf" target="_blank">View My Resume</a>
+        </p>
+    </div>
+</section>
+
+<!-- =========================
+     SKILLS
+========================== -->
+<section id="skills">
+    <div class="container">
+        <h2>Skills</h2>
+
+        <div class="skill">
+            <h3>HTML</h3>
+            <p>Structure of web pages.</p>
+            <progress value="20" max="100"></progress>
+        </div>
+
+        <div class="skill">
+            <h3>CSS</h3>
+            <p>Styling and layout.</p>
+            <progress value="20" max="100"></progress>
+        </div>
+
+        <div class="skill">
+            <h3>JavaScript</h3>
+            <p>Interactivity and logic.</p>
+            <progress value="20" max="100"></progress>
+        </div>
+    </div>
+</section>
+
+<!-- =========================
+     FOOTER
+========================== -->
+<footer>
+    <p>&copy; 2026 NeroFior. All rights reserved.</p>
+
+    <div class="social-links">
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
